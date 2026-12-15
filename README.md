@@ -7,8 +7,8 @@ A scoped coding assistant built with **Google Agent Development Kit (ADK)** and 
 The agent (`coding_agent` in `agent.py`) connects to four MCP toolsets:
 
 | Toolset | Prefix | Transport | Scope / Guardrails | 
-| :--- | :--- | :--- | :--- | :--- |
-| **GitHub Read** | `github_read_*` | Streamable HTTP (`api.githubcopilot.com/mcp/`) | `get_me`, `get_file_contents`, `list_branches`, `search_repositories` | 
+| :--- | :--- | :--- | :--- |
+| **GitHub Read** | `github_read_*` | Streamable HTTP (`api.githubcopilot.com/mcp/`) | `get_me`, `get_file_contents`, `list_branches`, `search_repositories` |
 | **GitHub Write** | `github_write_*` | Streamable HTTP (`api.githubcopilot.com/mcp/`) | `create_or_update_file`, `push_files` |
 | **Local Filesystem** | `fs_*` | `stdio` (`@modelcontextprotocol/server-filesystem`) | Strictly restricted to `workspace/` |
 | **Local Shell** | `shell_*` | `stdio` (`server/shell_server.py`) | Allowlisted: `python`, `pytest`, `pip`, `node`, `npm`, `npx` inside `workspace/` |
